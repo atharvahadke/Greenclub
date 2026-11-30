@@ -1,0 +1,6 @@
+{
+  "name": "Green Club — Mobile Fasting Tracker",
+  "description": "Track student phone switch-off hours, calculate per-device electricity and money savings, and sync club JSON data to GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
