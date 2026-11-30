@@ -12,9 +12,9 @@ export interface GitHubSyncConfig {
  * and update owner/repo to match your GitHub repository.
  */
 export const GITHUB_SYNC_CONFIG: GitHubSyncConfig = {
-  token: 'github_key',
-  owner: 'your-github-username',
-  repo: 'green-club-mobile-fasting',
+  token: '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',
+  owner: 'atharvahadke',
+  repo: 'Greenclub',
   branch: 'main',
   filePath: 'src/data/greenClubData.json',
 };
